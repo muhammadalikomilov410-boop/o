@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savat — Antik Apteka</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>✦</span> Yetkazib berish Toshkent bo'ylab bepul — 100 000 so'mdan yuqori buyurtmalarga <span>✦</span>
+    </div>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌿</div>
+          Antik <span>Apteka</span>
+        </a>
+
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="index.html#products">Mahsulotlar</a></li>
+            <li><a href="index.html#categories">Kategoriyalar</a></li>
+            <li><a href="index.html#about">Biz haqimizda</a></li>
+            <li><a href="cart.html" class="active">Savat</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-btn">
+          🛒 Savat
+          <span class="cart-count" style="display:none;">0</span>
+        </a>
+
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Savat</h1>
+      <p>Tanlagan mahsulotlaringizni ko'rib chiqing</p>
+    </div>
+  </div>
+
+  <!-- CART SECTION -->
+  <section class="cart-section">
+    <div class="container">
+
+      <!-- Bo'sh savat -->
+      <div id="cart-empty" class="cart-empty" style="display:none;">
+        <div class="cart-empty-icon">🛒</div>
+        <h2>Savat hozircha bo'sh</h2>
+        <p>Mahsulotlar sahifasiga o'tib, o'zingizga kerakli dorilarni tanlang.</p>
+        <a href="index.html#products" class="btn btn-primary">Mahsulotlarni ko'rish</a>
+      </div>
+
+      <!-- Savat mazmuni -->
+      <div id="cart-content" style="display:none;">
+        <div class="cart-table-wrapper">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Mahsulot</th>
+                <th>Narx</th>
+                <th>Miqdor</th>
+                <th>Jami</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="cart-body">
+              <!-- JS orqali to'ldiriladi -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cart-summary">
+          <div class="summary-box">
+            <h3>Buyurtma xulosasi</h3>
+            <div class="summary-row">
+              <span id="summary-count">0 ta mahsulot</span>
+              <span id="summary-subtotal">0 so'm</span>
+            </div>
+            <div class="summary-row">
+              <span>Yetkazib berish</span>
+              <span style="color: var(--olive);">Bepul</span>
+            </div>
+            <div class="summary-row total">
+              <span>Umumiy summa</span>
+              <span id="summary-total">0 so'm</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary">Rasmiylashtirishga o'tish</a>
+            <a href="index.html#products" class="btn btn-outline" style="margin-top:12px; border-color:var(--burgundy); color:var(--burgundy);">Xaridni davom ettirish</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌿</div>
+            Antik <span>Apteka</span>
+          </a>
+          <p>Klassik an'analar asosida ishlaydigan onlayn dorixona. Tabiatning shifo kuchini sizga yetkazamiz.</p>
+        </div>
+        <div>
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="index.html#products">Mahsulotlar</a></li>
+            <li><a href="cart.html">Savat</a></li>
+            <li><a href="checkout.html">Rasmiylashtirish</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kategoriyalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#categories">Og'riq qoldiruvchilar</a></li>
+            <li><a href="index.html#categories">Vitaminlar</a></li>
+            <li><a href="index.html#categories">O'simlik dorilar</a></li>
+            <li><a href="index.html#categories">Teri parvarishi</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Aloqa</h4>
+          <p>📍 Toshkent, Chilonzor tumani</p>
+          <p>📞 +998 90 123 45 67</p>
+          <p>✉️ info@antikapteka.uz</p>
+          <p>🕐 09:00 — 21:00 (har kuni)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Antik Apteka. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

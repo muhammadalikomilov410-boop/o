@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antik Apteka — Klassik dorixona</title>
+  <meta name="description" content="Antik Apteka — antiqa uslubdagi onlayn dorixona. Tabiiy dorilar, vitaminlar va parvarish vositalari.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>✦</span> Yetkazib berish Toshkent bo'ylab bepul — 100 000 so'mdan yuqori buyurtmalarga <span>✦</span>
+    </div>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌿</div>
+          Antik <span>Apteka</span>
+        </a>
+
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Bosh sahifa</a></li>
+            <li><a href="#products">Mahsulotlar</a></li>
+            <li><a href="#categories">Kategoriyalar</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="cart.html">Savat</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-btn">
+          🛒 Savat
+          <span class="cart-count" style="display:none;">0</span>
+        </a>
+
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">Est. 1897 · Klassik an'analar</div>
+      <h1>Tabiatning shifo <span>xazinasi</span></h1>
+      <p>Antik Apteka — avlodlar sinovidan o'tgan tabiiy dorilar, vitaminlar va parvarish vositalari. Sifat va ishonch bir joyda.</p>
+      <a href="#products" class="btn btn-primary">Mahsulotlarni ko'rish</a>
+    </div>
+  </section>
+
+  <!-- KATEGORIYALAR -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-title">
+        <h2>Kategoriyalar</h2>
+        <p>Sizning salomatligingiz uchun eng kerakli guruhlar</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-icon">💊</div>
+          <h3>Og'riq qoldiruvchilar</h3>
+          <p>Tez ta'sir qiluvchi gel va tabletkalar</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🍊</div>
+          <h3>Vitaminlar</h3>
+          <p>Kunlik vitamin va minerallar</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🌿</div>
+          <h3>O'simlik dorilar</h3>
+          <p>Tabiiy damlamalar va choylar</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">✨</div>
+          <h3>Teri parvarishi</h3>
+          <p>Kremlar, yog'lar va tonerlar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAHSULOTLAR -->
+  <section class="section" id="products" style="background: var(--beige);">
+    <div class="container">
+      <div class="section-title">
+        <h2>Tanlangan mahsulotlar</h2>
+        <p>Eng ko'p tanlanadigan va sifatli dorilarimiz</p>
+      </div>
+      <div class="products-grid" id="featured-products">
+        <!-- JS orqali to'ldiriladi -->
+      </div>
+      <div style="text-align:center; margin-top: 40px;">
+        <a href="#all-products-section" class="btn btn-outline" style="border-color: var(--burgundy); color: var(--burgundy);" onclick="document.getElementById('all-products-section').scrollIntoView({behavior:'smooth'})">Barcha mahsulotlar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BARCHA MAHSULOTLAR -->
+  <section class="section" id="all-products-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Barcha mahsulotlar</h2>
+        <p>Antik Apteka katalogi — 12 ta tanlangan mahsulot</p>
+      </div>
+      <div class="products-grid" id="all-products">
+        <!-- JS orqali to'ldiriladi -->
+      </div>
+    </div>
+  </section>
+
+  <!-- BIZ HAQIMIZDA -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1576602976047-174e57a16199?w=700&q=80" alt="Antik Apteka interyeri">
+        </div>
+        <div class="about-content">
+          <h2>Biz haqimizda</h2>
+          <p>Antik Apteka 1897-yildan buyon oilaviy an'analarni davom ettirib kelmoqda. Biz faqat ishonchli manbalardan olingan tabiiy va sifatli dorilarni taklif etamiz.</p>
+          <p>Har bir mahsulotimiz qat'iy nazoratdan o'tadi. Maqsadimiz — mijozlarimizga nafaqat dori, balki ishonch va g'amxo'rlik yetkazish.</p>
+          <div class="about-features">
+            <div class="feature-item"><span>✓</span> 100% original mahsulotlar</div>
+            <div class="feature-item"><span>✓</span> Tez yetkazib berish</div>
+            <div class="feature-item"><span>✓</span> Mutaxassis maslahati</div>
+            <div class="feature-item"><span>✓</span> Qulay to'lov usullari</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌿</div>
+            Antik <span>Apteka</span>
+          </a>
+          <p>Klassik an'analar asosida ishlaydigan onlayn dorixona. Tabiatning shifo kuchini sizga yetkazamiz.</p>
+        </div>
+        <div>
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="#products">Mahsulotlar</a></li>
+            <li><a href="cart.html">Savat</a></li>
+            <li><a href="checkout.html">Rasmiylashtirish</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kategoriyalar</h4>
+          <ul class="footer-links">
+            <li><a href="#categories">Og'riq qoldiruvchilar</a></li>
+            <li><a href="#categories">Vitaminlar</a></li>
+            <li><a href="#categories">O'simlik dorilar</a></li>
+            <li><a href="#categories">Teri parvarishi</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Aloqa</h4>
+          <p>📍 Toshkent, Chilonzor tumani</p>
+          <p>📞 +998 90 123 45 67</p>
+          <p>✉️ info@antikapteka.uz</p>
+          <p>🕐 09:00 — 21:00 (har kuni)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Antik Apteka. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

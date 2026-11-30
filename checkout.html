@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasmiylashtirish — Antik Apteka</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <span>✦</span> Yetkazib berish Toshkent bo'ylab bepul — 100 000 so'mdan yuqori buyurtmalarga <span>✦</span>
+    </div>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌿</div>
+          Antik <span>Apteka</span>
+        </a>
+
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="index.html#products">Mahsulotlar</a></li>
+            <li><a href="index.html#categories">Kategoriyalar</a></li>
+            <li><a href="index.html#about">Biz haqimizda</a></li>
+            <li><a href="cart.html">Savat</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-btn">
+          🛒 Savat
+          <span class="cart-count" style="display:none;">0</span>
+        </a>
+
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Rasmiylashtirish</h1>
+      <p>Buyurtmangizni yakunlash uchun ma'lumotlarni kiriting</p>
+    </div>
+  </div>
+
+  <!-- CHECKOUT -->
+  <div class="container">
+    <div class="checkout-grid">
+
+      <!-- Forma -->
+      <form class="checkout-form" id="checkout-form">
+        <h2>Yetkazib berish ma'lumotlari</h2>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="customer-name">To'liq ism *</label>
+            <input type="text" id="customer-name" name="name" placeholder="Ism Familiya" required>
+          </div>
+          <div class="form-group">
+            <label for="customer-phone">Telefon raqam *</label>
+            <input type="tel" id="customer-phone" name="phone" placeholder="+998 90 123 45 67" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="customer-address">Manzil *</label>
+          <textarea id="customer-address" name="address" rows="3" placeholder="Shahar, tuman, ko'cha, uy raqami" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="customer-note">Qo'shimcha izoh (ixtiyoriy)</label>
+          <textarea id="customer-note" name="note" rows="2" placeholder="Yetkazib berish bo'yicha maxsus ko'rsatmalar..."></textarea>
+        </div>
+
+        <h2 style="margin-top: 35px;">To'lov usuli</h2>
+        <div class="payment-options">
+          <label class="payment-option selected">
+            <input type="radio" name="payment" value="cash" checked>
+            <div>
+              <strong>Yetkazib berishda naqd</strong>
+              <div style="font-size:0.85rem; color:var(--text-muted);">Kuryerga naqd pul bilan to'laysiz</div>
+            </div>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="card">
+            <div>
+              <strong>Bank kartasi</strong>
+              <div style="font-size:0.85rem; color:var(--text-muted);">Uzcard / Humo / Visa / Mastercard</div>
+            </div>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:30px; padding:16px;">
+          Buyurtmani tasdiqlash
+        </button>
+      </form>
+
+      <!-- Buyurtma xulosasi -->
+      <div class="order-summary">
+        <h2>Buyurtma xulosasi</h2>
+        <div class="order-items" id="order-items">
+          <!-- JS orqali to'ldiriladi -->
+        </div>
+        <div class="summary-row">
+          <span>Mahsulotlar</span>
+          <span id="order-subtotal">0 so'm</span>
+        </div>
+        <div class="summary-row">
+          <span>Yetkazib berish</span>
+          <span style="color: var(--olive);">Bepul</span>
+        </div>
+        <div class="summary-row total">
+          <span>Jami</span>
+          <span id="order-total">0 so'm</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div class="success-overlay" id="success-overlay">
+    <div class="success-modal">
+      <div class="success-icon">✓</div>
+      <h2>Buyurtma qabul qilindi!</h2>
+      <p>Rahmat! Buyurtmangiz muvaffaqiyatli rasmiylashtirildi.<br>
+        Buyurtma raqami: <strong id="order-id-display">—</strong></p>
+      <p style="font-size:0.9rem; color:var(--text-muted);">Tez orada operatorlarimiz siz bilan bog'lanadi.</p>
+      <a href="index.html" class="btn btn-primary" style="margin-top:10px;">Bosh sahifaga qaytish</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌿</div>
+            Antik <span>Apteka</span>
+          </a>
+          <p>Klassik an'analar asosida ishlaydigan onlayn dorixona. Tabiatning shifo kuchini sizga yetkazamiz.</p>
+        </div>
+        <div>
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="index.html#products">Mahsulotlar</a></li>
+            <li><a href="cart.html">Savat</a></li>
+            <li><a href="checkout.html">Rasmiylashtirish</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kategoriyalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#categories">Og'riq qoldiruvchilar</a></li>
+            <li><a href="index.html#categories">Vitaminlar</a></li>
+            <li><a href="index.html#categories">O'simlik dorilar</a></li>
+            <li><a href="index.html#categories">Teri parvarishi</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Aloqa</h4>
+          <p>📍 Toshkent, Chilonzor tumani</p>
+          <p>📞 +998 90 123 45 67</p>
+          <p>✉️ info@antikapteka.uz</p>
+          <p>🕐 09:00 — 21:00 (har kuni)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Antik Apteka. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
